@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+_scratch/
+_qa/
+.DS_Store
+Thumbs.db
+.venv/
+venv/
+
+# fonts are fetched on first build
+brand/fonts/
+skills/brandpress/assets/example/fonts/
+
+# example output is regenerated; only the manual and the card are committed
+# as proof, via the negations below
+skills/brandpress/assets/example/output/*
+!skills/brandpress/assets/example/output/aster-brand-manual.pdf
+!skills/brandpress/assets/example/output/aster-card_85x55mm_bleed3mm.pdf
